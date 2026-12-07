@@ -19,7 +19,8 @@ An introduction to Large Language Models (LLMs) and its application on software 
 
 ## 📅 Past events and videos
 
-* 🎥 [Fixme Sample event Dec 1 - 13, 2022](https://indico.cern.ch/)
+* ⛏️ 1st hackathon - [https://indico.cern.ch/event/1729528/](https://indico.cern.ch/event/1729528/)
+* ⛏️ 2nd hackathon - [https://indico.cern.ch/event/1756072/](https://indico.cern.ch/event/1756072/)
 
 Emoji key: 🎥 (full video recordings available), ⛏️ (hackathon)
 

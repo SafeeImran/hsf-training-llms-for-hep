@@ -45,7 +45,7 @@ is done with labeled data, and comes in many different forms, such as instructio
 fine-tuning and classification fine-tuning.
 
 
-# Limitations 
+# Limitations
 
 ## Limitations of LLMs
 
